@@ -1,1 +1,53 @@
-Welcome to the SportsApp wiki!
+# Meeting Minutes
+## Meeting Information
+**Meeting Date/Time:** Thursday, September 26th, 2024 | 9:30 PM   
+**Meeting Purpose:** Start the Project  
+**Meeting Location:** Online  
+**Note Taker:** Everyone  
+
+## Attendees
+People who attended:
+- Monika Moanes [MonikaaMoanes](https://github.com/MonikaaMoanes)
+- Khalil Garaali [KhalilGarali](https://github.com/KhalilGarali)
+- Ziad [Ziadsharkos](https://github.com/Ziadsharkos)
+- Patrick MacEachen [patrickmac3](https://github.com/patrickmac3)
+- Youssef Alsheghri [yousfino](https://github.com/yousfino)
+- Wadeh Hamati [wade3hamati](https://github.com/wade3hamati)
+- Joud Babik [JRB958](https://github.com/JRB958)
+- Daniel Duguay [DanDuguay](https://github.com/DanDuguay) 
+- Nicolas Chelico [NicolasChelico](https://github.com/NicolasChelico)
+- Walid Achlaf [walidoow](https://github.com/walidoow)
+
+## Agenda Items
+
+Item | Description
+---- | ----
+Team Name | • Pick the name of the team
+Stack | • Every member suggests a stack and mention pros and cons<br>• Members decide on the best stack
+GitHub |  • Discuss GitHub requirements<br>• Choose members to set up GitHub
+Team Structure |  • Discuss the structure of the team<br>• Discuss the different roles <br>• role assignments
+Project Requirements | • Select 5 members to draft requirements and risks for team feedback
+
+## Discussion Items
+Item | Notes |
+---- | ---- |
+Team Name | • Team name Sporta <br>• Application name SportsApp |
+Stack | • Mobile Application.<br>• React Native for the mobile app framework.<ul><li> Redux for state management.</li><li>Axios for Request management.</li></ul>• Spring Boot<ul><li>**_Log4j_** for logging.</li><li>_**Spring Security**_ for authentication.</li><li>_**Spring JPA**_ for data.</li><li>**_Kubernetes_**, **_Helm_**, **_Granfana_**, and **_Prometheus_** for metrics.</li><li>MongoDB.</li><li>**_SonarQube_** for static analysis.</li><li>**_k9s_** for local testing.</li><li>**_RabbitMQ_**.</li></ul></li></ul> |
+GitHub | • Monorepo within an organization <br>• Everyone is an equal “owner” of the project.<br>• Create a GitHub pipeline.|
+Team Structure | • Split into different teams <ul><li>(Frontend and Backend)</li><li>We can allow task transfer from one team to another to support the opposite team </li><li>Each team member will stick to their specific role and not stray away completely from their responsibilities</li><li>if and only if the team that takes on the new tasks is handling their tasks.</li></ul>• Scrum meetings <ul><li>For each team independently</li><li>Have a single scrum master for both teams to bridge them both.</li><li>At one point we should meet as a whole, with everyone, at the end of each spring (sprint retrospective)</li></ul><br>• In sprint planning, we will have a session where each team will be doing their task poker, and decide on tasks to take on. <br> • Weekly refinement meeting: each team will decide on how many story points to allocate to each task (task poker). <br>• We will Likely need a separate infrastructure team.<br>• For the first sprint, we decided that we will try to have stories for one sprint added to github.<br>• PO will be ordering the tasks|
+Project Requirements| • Create three personas. <br>• 5 members will be drafting The project requirements for the team to discuss including _**Risks, User stories, Task breakdown**_<ul><li> (Requirements -> User Stories) Once requirements are confirmed by team members, the same 5 team members can derive the user stories from requirements and later the team will confirm and add votes for points. </li><li> (User stories -> Task breakdown) Once user stories are confirmed and voted on, the same team will create task breakdown </li></ul>• Transfer all the user stories and their details to GitHub and create the project board|
+
+
+## Action Items
+Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|GitHub/ Set up the pipeline | [wade3hamati](https://github.com/wade3hamati), [walidoow](https://github.com/walidoow) | N/A |
+|Project Requirements/ Create 3 Personas | [patrickmac3](https://github.com/patrickmac3), [MonikaaMoanes](https://github.com/MonikaaMoanes)| N/A |
+|Project Requirements/ Draft requirements, risks, user stories, task breakdown  | [KhalilGarali](https://github.com/KhalilGarali), [JRB958](https://github.com/JRB958), [NicolasChelico](https://github.com/NicolasChelico), [Ziadsharkos](https://github.com/Ziadsharkos),[yousfino](https://github.com/yousfino)  | N/A |
+|Project Requirements/ Give feedback on project requirements drafts | Everyone | N/A |
+|Project Requirements/ Create GitHub issues and Project Board |[DanDuguay](https://github.com/DanDuguay) | N/A |
+
+
+
+## Other Notes & Information
+N/A
