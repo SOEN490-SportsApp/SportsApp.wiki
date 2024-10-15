@@ -47,17 +47,16 @@ Item | Responsible | Due Date |
 |Project Requirements/ Give feedback on project requirements drafts | Everyone | N/A |
 |Project Requirements/ Create GitHub issues and Project Board |[DanDuguay](https://github.com/DanDuguay) | N/A |
 
-
-
 ## Other Notes & Information
 N/A
 
+
 # Meeting Minutes - Meeting 2
 ## Meeting Information
-**Meeting Date/Time:** Saturday, October 5th, 2024 | 8:30 AM 
-**Meeting Purpose:** Requirements review 
+**Meeting Date/Time:** Saturday, October 5th, 2024 | 8:30 AM   
+**Meeting Purpose:** Project requirements validation  
 **Meeting Location:** Online  
-**Note Taker:**   [NicolasChelico](https://github.com/NicolasChelico)
+**Note Taker:** (https://github.com/NicolasChelico)
 
 ## Attendees
 People who attended:
