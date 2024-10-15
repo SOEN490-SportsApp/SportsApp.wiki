@@ -1,4 +1,4 @@
-# Meeting Minutes - Meeting 1
+# Meeting Minutes - Meeting 2
 ## Meeting Information
 **Meeting Date/Time:** Thursday, September 26th, 2024 | 9:30 PM   
 **Meeting Purpose:** Start the Project  
