@@ -50,6 +50,43 @@ Item | Responsible | Due Date |
 ## Other Notes & Information
 N/A
 
+# Meeting Minutes - 02/10/24
+## Meeting Information
+**Meeting Date/Time:** Wednesday, October 2nd, 2024 | 5:00 PM   
+**Meeting Purpose:** initial Project requirements   
+**Meeting Location:** Online  
+**Note Taker:** (https://github.com/NicolasChelico)
+
+## Attendees
+People who attended:
+- Ziad [Ziadsharkos](https://github.com/Ziadsharkos)
+- Joud Babik [JRB958](https://github.com/JRB958)
+- Nicolas Chelico [NicolasChelico](https://github.com/NicolasChelico)
+- Walid Achlaf [walidoow](https://github.com/walidoow)
+
+## Agenda Items
+
+Item | Description
+---- | ----
+Project Requirements |Construct and come up with the initial list of requirements for the project on excel sheet. Also set date for project requirements refinement. 
+
+
+## Discussion Items
+Item | Notes |
+---- | ---- |
+Project Requirements| • Agreed on excel as tool for initial requirements. Divided the requirements into 11 sections
+* User profiles, Event Management, Event Browsing & Participation, Location, in-app communication, search filtration, Tournaments creation, Tournaments participation, tournament metrics, 1v1 tournaments, player endorsement system and general functionalities
+
+
+
+## Action Items
+Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|Excel/ Set up initial requirements | [NicolasChelico](https://github.com/NicolasChelico), [walidoow](https://github.com/walidoow),Ziad [Ziadsharkos](https://github.com/Ziadsharkos) ,(https://github.com/KhalilGarali) | N/A |
+
+
+## Other Notes & Information
+N/A
 
 # Meeting Minutes - 05/10/24
 ## Meeting Information
