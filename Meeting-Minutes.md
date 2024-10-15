@@ -1,4 +1,4 @@
-# Meeting Minutes - Meeting 1
+# Meeting Minutes - 26/09/24
 ## Meeting Information
 **Meeting Date/Time:** Thursday, September 26th, 2024 | 9:30 PM   
 **Meeting Purpose:** Start the Project  
@@ -51,7 +51,7 @@ Item | Responsible | Due Date |
 N/A
 
 
-# Meeting Minutes - Meeting 2
+# Meeting Minutes - 05/10/24
 ## Meeting Information
 **Meeting Date/Time:** Saturday, October 5th, 2024 | 8:30 AM   
 **Meeting Purpose:** Project requirements validation  
