@@ -51,3 +51,40 @@ Item | Responsible | Due Date |
 
 ## Other Notes & Information
 N/A
+
+# Meeting Minutes - Meeting 2
+## Meeting Information
+**Meeting Date/Time:** Saturday, October 5th, 2024 | 8:30 AM 
+**Meeting Purpose:** Requirements review 
+**Meeting Location:** Online  
+**Note Taker:**   [NicolasChelico](https://github.com/NicolasChelico)
+
+## Attendees
+People who attended:
+- Khalil Garaali [KhalilGarali](https://github.com/KhalilGarali)
+- Ziad [Ziadsharkos](https://github.com/Ziadsharkos)
+- Wadeh Hamati [wade3hamati](https://github.com/wade3hamati)
+- Joud Babik [JRB958](https://github.com/JRB958)
+- Nicolas Chelico [NicolasChelico](https://github.com/NicolasChelico)
+- Walid Achlaf [walidoow](https://github.com/walidoow)
+
+## Agenda Items
+
+Item | Description
+---- | ----
+Project Requirements | • Review comments on initial requirements to start writing them into github issues. Also how to divide the user story workload
+
+## Discussion Items
+Item | Notes |
+---- | ---- |
+Project Requirements| • Validated which project requirements are suitable for our application as well as adjustments for the ones we weren't sure of.
+
+
+## Action Items
+Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|GitHub/ Set up user stories and labels | [NicolasChelico](https://github.com/NicolasChelico), [walidoow](https://github.com/walidoow),[DanDuguay](https://github.com/DanDuguay) ,(https://github.com/KhalilGarali) | N/A |
+
+
+## Other Notes & Information
+N/A
