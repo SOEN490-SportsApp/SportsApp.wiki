@@ -124,3 +124,68 @@ Item | Responsible | Due Date |
 
 ## Other Notes & Information
 N/A
+
+
+
+
+
+
+
+
+
+
+
+# Meeting Minutes - 20/10/24
+## Meeting Information
+**Meeting Date/Time:** Sunday, October 20th, 2024 | 10:00 AM   
+**Meeting Purpose:** Team updates | iteration 3 planning  
+**Meeting Location:** Online  
+**Note Taker:** Joud Babik [JRB958](https://github.com/JRB958) & Nicolas Chelico [NicolasChelico](https://github.com/NicolasChelico)
+
+## Attendees
+People who attended:
+- Monika Moanes [MonikaaMoanes](https://github.com/MonikaaMoanes)
+- Khalil Garaali [KhalilGarali](https://github.com/KhalilGarali)
+- Ziad [Ziadsharkos](https://github.com/Ziadsharkos)
+- Patrick MacEachen [patrickmac3](https://github.com/patrickmac3)
+- Youssef Alsheghri [yousfino](https://github.com/yousfino)
+- Wadeh Hamati [wade3hamati](https://github.com/wade3hamati)
+- Joud Babik [JRB958](https://github.com/JRB958)
+- Daniel Duguay [DanDuguay](https://github.com/DanDuguay) 
+- Nicolas Chelico [NicolasChelico](https://github.com/NicolasChelico)
+
+## Agenda Items
+
+Item | Description
+---- | ----
+Update finished tasks | • Update what was done already
+Iteration 3 Plan | • Confirm recurrent meeting time for the whole team scrum<br>• Confirm recurrent meeting time for the Front/Back end teams<br>• Decide on which documentations to create
+
+
+## Discussion Items
+Item | Notes |
+---- | ---- |
+Updates on finished tasks | • The Team Scrum meeting is on Wednesdays at 8:30 PM<br>• Youssef created the wireframes and posted them on Github [Wiki](https://github.com/SOEN490-SportsApp/SportsApp/wiki/Wireframes)<br>• The assigned team ([DanDuguay](https://github.com/DanDuguay), [NicolasChelico](https://github.com/NicolasChelico), [KhalilGarali](https://github.com/KhalilGarali), [walidoow](https://github.com/walidoow) created GitHub Issues for all the user stories based on the requirements|
+Iteration 3 Plan | •Decide which Diagrams to do: <ul><li>Deployment Diagram<br> </li><li>Data Base Model</li><li>Architecture Diagram</li><li>Event Flow Diagram</li><li>Use Case  Diagram</li></ul><br> •Testing Plan Document<br>•Risk Assesment Document<br>|
+Testing Plan | TBD on Wednesday|
+Risk Assessment | finish all risks analysis| 
+
+
+
+## Action Items
+Item | Responsible | Due Date |
+| ---- | ---- | ---- |
+|Iteration 3 plan/ Decide which diagrams to do |  • Deployment Diagram ([wade3hamati](https://github.com/wade3hamati),[walidoow](https://github.com/walidoow))<br> • Data Base Model ([NicolasChelico](https://github.com/NicolasChelico),[JRB958](https://github.com/JRB958), [patrickmac3](https://github.com/patrickmac3))<br> • Architecture Diagram  ([KhalilGarali](https://github.com/KhalilGarali), [Ziadsharkos](https://github.com/Ziadsharkos), [walidoow](https://github.com/walidoow), [JRB958](https://github.com/JRB958)) <br> • Event Flow Diagram ( [yousfino](https://github.com/yousfino),  [MonikaaMoanes](https://github.com/MonikaaMoanes))<br> • Use Case Diagram ([patrickmac3](https://github.com/patrickmac3), [DanDuguay](https://github.com/DanDuguay))| 26th October |
+|Iteration 3 plan/Give feedback on posted diagrams | Everyone | 27th October
+|Iteration 3 plan/Decide front/back end team times|each team agrees and vote|21th October|
+|Iteration 3 plan/Fill up user stories with details|each team agrees and vote|27th October|
+|Iteration 3 plan/Ask the professor about where to post documents|[JRB958](https://github.com/JRB958)|23rd Oct|
+|Iteration 3 plan/Post meeting minutes on GitHub|[JRB958](https://github.com/JRB958)|20th Oct|
+|Iteration 3 plan/Risk Assessment|[DanDuguay](https://github.com/DanDuguay), [yousfino](https://github.com/yousfino), and if needed [NicolasChelico](https://github.com/NicolasChelico) & [JRB958](https://github.com/JRB958)|20th Oct|
+
+
+## Other Notes & Information
+Agenda for Wednesday 23rd October team scrum:
+- Confirm individual team meeting times
+- Update status on diagram and document creation (discuss testing)
+- Discuss roles for the project (PO, Scrum  master)
