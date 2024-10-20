@@ -181,7 +181,7 @@ Item | Responsible | Due Date |
 |Iteration 3 plan/Fill up user stories with details|each team agrees and vote|27th October|
 |Iteration 3 plan/Ask the professor about where to post documents|[JRB958](https://github.com/JRB958)|23rd Oct|
 |Iteration 3 plan/Post meeting minutes on GitHub|[JRB958](https://github.com/JRB958)|20th Oct|
-|Iteration 3 plan/Risk Assessment|[DanDuguay](https://github.com/DanDuguay), [yousfino](https://github.com/yousfino), and if needed [NicolasChelico](https://github.com/NicolasChelico) & [JRB958](https://github.com/JRB958)|20th Oct|
+|Iteration 3 plan/Risk Assessment|[DanDuguay](https://github.com/DanDuguay), [yousfino](https://github.com/yousfino), and if needed [NicolasChelico](https://github.com/NicolasChelico) & [JRB958](https://github.com/JRB958)|26th Oct|
 
 
 ## Other Notes & Information
