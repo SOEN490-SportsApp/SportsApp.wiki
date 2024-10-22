@@ -1,1 +1,3 @@
-"Describe in bullet points or max one paragraph the most significant risk to the project. Conclude this discussion with how you have attacked this risk first (link to code or stories to provide concrete evidence)"
+"Describe in bullet points or max one paragraph the most significant risk to the project. Conclude this discussion with how you have attacked this risk first (link to code or stories to provide concrete evidence)
+
+Write the risks that will kill your project!"
