@@ -10,7 +10,7 @@ Patrick:
 - Work on DB model.
 - Working on use cases to put in wiki.
 
-### Wadeh:
+Wadeh:
 - Deployment diagram
 
 Walid:
