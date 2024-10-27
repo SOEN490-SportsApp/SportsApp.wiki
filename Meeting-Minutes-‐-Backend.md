@@ -1,7 +1,7 @@
 Attendees:
 Dan, Patrick, Ziad, Walid, Wadeh, Joud
 
-# Scrum -- 26/10/2024:
+# Scrum -- 26/10/2024
 
 Dan:
  - Risk management table done in drive
