@@ -1,4 +1,6 @@
-# Wireframes
+Reference to GitHub issue [#106](https://github.com/SOEN490-SportsApp/SportsApp/issues/106)
+***
+
 
 ### [Wireframes #1](https://www.figma.com/design/U7Vz5emcmU5cGHdhL35k9T/Wireframes-Sprint-1?node-id=0-1&node-type=canvas&t=HE6Ddg3a2ba29C6T-0)
 #### Welcome Page
