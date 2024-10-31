@@ -1,3 +1,4 @@
 "Describe how you are going to make money or have some other kind of measurable impact."
 
 ## Financial Prospects: 
+-- Nico
