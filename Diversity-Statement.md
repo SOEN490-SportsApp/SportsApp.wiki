@@ -16,7 +16,7 @@ At Sporta, we are committed to creating an inclusive community that celebrates d
 #### 4. **Equal Opportunity and Representation**
    - We are committed to ensuring that users of all genders, ages, and backgrounds have equal opportunities to participate and feel represented. Sporta actively encourages events and features that encourage underrepresented groups to join and thrive in the community.
 
-#### 6. **Encouraging Feedback for Improvement**
+#### 5. **Encouraging Feedback for Improvement**
    - We welcome feedback on how we can make Sporta more inclusive and user-friendly. Our team actively seeks input from our community to understand and meet the diverse needs of our users.
 
 Sporta believes that by embracing diversity and inclusion, we can build a stronger, more connected sports community. We are committed to continuous improvement, ensuring that our platform remains a safe, welcoming space for all sports enthusiasts.
