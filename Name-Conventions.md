@@ -1,9 +1,3 @@
-"List your naming conventions or just provide a link to the standard ones used online.
-
-For example: [Java naming conventions](http://www.oracle.com/technetwork/java/codeconventions-135099.html)"
-
-# Naming Conventions
-
 To maintain clarity and consistency across our project, we follow standardized conventions for commit messages and branch naming. Below, you’ll find our guidelines for each, along with examples to illustrate proper usage.
 
 ---
@@ -13,6 +7,7 @@ To maintain clarity and consistency across our project, we follow standardized c
 We follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification to ensure commit messages are informative and standardized. Our commit message structure is as follows:
 
 **Format:**
+GH-#: [purpose] Message
 
 **Components:**
 - `#` – The issue or ticket number related to the commit (e.g., 42).
@@ -33,7 +28,7 @@ We follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0
 - `test`: Adding or modifying tests.
 
 **Example:**
-
+GH-2: [feat] Added new endpoint
 > *Remember to adhere to the specified spaces and capitalization.*
 
 ---
@@ -43,8 +38,7 @@ We follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0
 To keep our Git workflow organized and clear, we use a structured branch naming convention. This enables team members to quickly understand the purpose of each branch.
 
 **Format:**
-
-
+<category/reference/description-in-kebab-case>
 
 ### Components:
 1. **Category** – Start with a category from the list below:
