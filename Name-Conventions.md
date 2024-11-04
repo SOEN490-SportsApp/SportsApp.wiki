@@ -7,6 +7,7 @@ To maintain clarity and consistency across our project, we follow standardized c
 We follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification to ensure commit messages are informative and standardized. Our commit message structure is as follows:
 
 **Format:**
+```plaintext
 GH-#: [purpose] Message
 
 **Components:**
@@ -28,6 +29,7 @@ GH-#: [purpose] Message
 - `test`: Adding or modifying tests.
 
 **Example:**
+```plaintext
 GH-2: [feat] Added new endpoint
 > *Remember to adhere to the specified spaces and capitalization.*
 
@@ -38,7 +40,8 @@ GH-2: [feat] Added new endpoint
 To keep our Git workflow organized and clear, we use a structured branch naming convention. This enables team members to quickly understand the purpose of each branch.
 
 **Format:**
-<category/reference/description-in-kebab-case>
+```bash
+<category/reference/description-in-kebab-case>'
 
 ### Components:
 1. **Category** – Start with a category from the list below:
