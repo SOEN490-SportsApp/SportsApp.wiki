@@ -8,7 +8,7 @@ We follow the [Conventional Commits](https://www.conventionalcommits.org/en/v1.0
 
 **Format:**
 ```plaintext
-GH-#: [purpose] Message
+GH-#: [purpose] Message```
 
 **Components:**
 - `#` – The issue or ticket number related to the commit (e.g., 42).
