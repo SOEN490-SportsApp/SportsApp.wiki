@@ -1,7 +1,6 @@
+# Scrum -- 26/10/2024
 Attendees:
 Dan, Patrick, Ziad, Walid, Wadeh, Joud
-
-# Scrum -- 26/10/2024
 
 Dan:
  - Risk management table done in drive
@@ -33,3 +32,75 @@ Action Items:
 Joud update the frontend team on creating tasks on github for diagrams
 Joud update the frontend team
 Dan ask Khalil on Gantt chart
+
+
+
+# Scrum -- 29/10/2024
+Attendees:
+Dan, Patrick, Ziad, Walid, Wadeh, Joud
+
+Note:
+Scrum for iteration 3, as well as doing task poker for iterations 4 and 5. In addition, assigning user stories and discussing upcoming sprint matters among the backend team. We keep in mind the priorities, and dependencies between tasks and iterations. Going through iteration 4 user stories and assigning user points using task poker.
+
+Dan:
+- Risk assessment document has been completed but needs formatting before being placed in the wiki.
+
+Patrick:
+-Good progress on the use case diagram, some things to be added/adjusted and will also be put in the wiki soon.
+
+Wadeh:
+- Made github hooks for consistent commits and link to the issue as well as work on the deployment diagram and frontend pipeline for Jest tests.
+
+Walid:
+- Worked on deployment diagram and set up CI pipeline for testing, PR was created and was merged. Set up deployment server. Domain name acquired - Sportahub.app
+
+Ziad:
+- Learning from the videos to develop microservices using Spring boot.
+
+Action Items: 
+- If anything is added to the wiki page, link it to an issue and vice-versa
+- Specify the description of the user profile getters with Khalil (walid)
+- Separate the user profile getters into 2 endpoints (full and filtered)
+- Everyone should finish up their wiki pages
+
+To pass to Frontend:
+Planning poker system: 
+Points are how many hours it would take you to do the task
+Not difficulty (that would be risk)
+Majority vote after discussion
+Nico, Walid wants to meet for endpoints
+
+# Scrum -- 05/11/2024
+Attendees:
+Dan, Patrick, Ziad, Walid, Wadeh, Joud
+
+Dan:
+- Waiting on other tasks to be done to start.
+- Requires libraries from frontend (Joud) to include in the wiki
+
+Patrick:
+- Update user profile research
+- User case diagram finished and will update to wiki
+- Started research for the “measurement” wiki page
+
+Wadeh:
+- Diversity Wiki Page
+- First drafts drafts for the backend pipeline
+- Commit hooks ready for the backend/frontend
+
+Walid:
+- User microservice
+- 100% test coverage
+- Gateway service developed locally
+
+Ziad:
+- Finished the naming convention wiki
+- Worked on get user endpoints (with full unit tests + started integration tests)
+
+Todo:
+- Walid has to setup KeyCloak
+- Wadeh has to test backend pipelines and hooks
+- Backend team needs to decide on the directory structure for pipeline & hooks to work.
+- 1.12 should it be broken down into more detailed stories?
+- 1.16 break down the tasks into more detailed tasks
+- 1.18 notification to the user of new badges and storage of past badges
