@@ -5,7 +5,7 @@ Include links to your signed IP opt-out, license, and NDA if applicable"
 
 ***
 
-# ## Legal and Ethical Issues
+# Legal and Ethical Issues
 ## Data Privacy and Security:
 ### Ensure user data is protected using robust encryption methods.
 ### Comply with relevant data protection regulations such as GDPR and CCPA.
