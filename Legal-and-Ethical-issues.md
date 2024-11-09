@@ -13,6 +13,8 @@ Include links to your signed IP opt-out, license, and NDA if applicable"
 * Implement energy-efficient practices in application hosting and development to minimize the environmental impact.
 ## Discrimination:
 * Design the application to be inclusive, avoiding any discrimination against minority groups.
-* Ensure accessibility features are in place to support users with disabilities.
 ## Impact on Jobs:
+* The SportsApp connects users passionate about playing sports, helping them find others in their area to create teams and participate in local games.
+* By facilitating public events and booking fields, the app could create opportunities for local sports organizers, coaches, and facilities to engage with a broader audience.
+* The app's features, such as performance tracking and skill level indication, can help users improve their skills and potentially transition into more competitive or professional roles.
 
