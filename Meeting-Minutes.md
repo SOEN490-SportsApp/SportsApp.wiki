@@ -193,9 +193,9 @@ Agenda for Wednesday 23rd October team scrum:
 
 
 # Meeting Minutes 23/10/2024
-Attendance: Everyone but Joud, Ziad & Youssef
-Absent: None
-Note taker: Nicolas
+* Attendance: Everyone but Joud, Ziad & Youssef
+* Absent: Joud Babik [JRB958](https://github.com/JRB958), Ziad [Ziadsharkos](https://github.com/Ziadsharkos), Youssef Alsheghri [yousfino](https://github.com/yousfino) because of SOEN 363 midterm
+* Note taker: Nicolas
 
 Agenda Items: 
 * Touched base: done
@@ -233,5 +233,82 @@ Action items:
 * Team will continue to work on diagrams
 
 Other Notes & Information
+
+# Meeting Minutes - 30/10/2024 
+
+Everyone attended:
+
+Backend updates:
+* Created user stories for user login, profile creation, retrieval, edit and assigned them
+* Wadeh and Walid created the actions for commits and branching and went over it for everyone to understand
+
+Frontend updates: 
+* Documentation tasks for the frontend team
+* Selected matching user stories with the ones from the backend
+* Selected JEST for testing
+
+Team decided to have a code freeze on Friday November 8th at 9 PM
+
+Assign individual members to maintain wiki pages
+* Deployment plan and infrastructure: Walid and Ziad
+* Diversity: Wadeh
+* Economic: Nico
+* Event Flow: Youssef
+* Infrastructure and tool: Dan (dan will update but members should send the content)
+* Legal and Ethical issues: Monica
+* Meeting Minutes: Joud
+* Naming Convention: Walid and Ziad
+* Performance: Patrick
+* Risks: Dan
+* Security: Khalil
+* Testing plan and continuous integration: Wadeh
+* Wireframe: Youssef
+
+# Meeting Minutes - 6/10/2024
+Attendees all - 8:30 PM
+Duration: 45 mins
+online
+
+
+* Invite the professor to the Github repo (Dan)
+* Event is full 
+* Presentation slides:
+  * Everyone fills out their own wiki, the rest: Youssef and Ziad for none-Wiki.
+  * Record the Presentation: Joud, Youssef (15 mins).
+  * Record the Demo: Login, creation, profile retrieval (potentially logout) + GitHub representation. Joud, Patrick, Nico
+* Release Notes: 
+  * Check out the GitHub documentation
+* Backend readme update and set up the main readme
+* Keycloak to create clients 
+
+Backend udpates: 
+* Ziad: profile retrieval done (integration test left) and unit is done - /api/user-service/user/id
+* Patrick: Edit Profile in progress
+* Dan: waiting
+* Walid: Creating a new user in the db, registering (linking created user to keycloak), working on some util for keycloak.
+* Wadeh: Wikis - pipelines
+
+Frontend updates: 
+* Khalil: finished user registration UI (no SSO yet) + test cases + require integrations
+* Monica: Homepage progress with elements to include 
+* Nico: finished user profile creation UI 
+* Youssef: finished the Sign in UI (no SSO yet)
+* Joud: finished axios + test, started UI for profile page display.
+
+Action items: 
+* Youssef and Ziad: Presentation prep
+* Everyone: update their wiki
+* Add logout as a UI for now for the demo with token reset in the storage
+* Dan: release notes
+* Walid: ReadMEs
+* Walid: set up the keycloak
+* Nico and Walid discussion over models
+* Walid: base URL for the axios 
+* Khalil + Walid: review timeline and breakdown of user stories (both frontend and backend)
+* Joud: Update the meeting minutes on GitHub
+* Joud + Walid: confirm axios token handling after Friday if needed.
+* Everyone: fill out the peer review [forms](https://docs.google.com/forms/d/e/1FAIpQLSdcsUvUDhG0PSXgHOZXMtLrnIrbJadMunkHEsjLxhyE7l9IRw/viewform)
+
+
 
 
