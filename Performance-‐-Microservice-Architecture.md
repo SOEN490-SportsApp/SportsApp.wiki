@@ -26,6 +26,9 @@ Scalability also applies to data management. Our database setup can include **sh
 ## 5. 📊 Monitoring and Predictive Scaling
 We’ll set up continuous monitoring for real-time insights into system performance, resource usage, and traffic patterns. Tools like Prometheus and Grafana can help us observe trends and identify bottlenecks before they become critical. With predictive scaling, we can use historical data to anticipate future demand spikes and proactively scale up resources, ensuring smooth operation even during unexpected load increases.
 
+## 6. :atom:  Frontend Performance 
+Reactive native will be optimized for rendering performance, with hooks like useMemo and useCallback, ensuring that unnecessary re-renders are avoided. Lazy Loading will be implemented for screens and components improving initial load time. We will also use Redux to manage the application state in a way that prevents re-computation and selective state updates will minimize performance overhead. Axios will also be used to facilitate concurrent API request and caching , reducing the frequency of network calls and optimizing data transfer. 
+
 ---
 
-In summary, our scalability plan combines 🧩 microservices, ☁️ Kubernetes autoscaling, 🔗 Kafka and service meshes, 🗄️ database sharding and replication, and 📊 monitoring to ensure that our system grows efficiently. This approach means we can handle increased demand without impacting performance, costs, or user experience.
+In summary, our scalability plan combines 🧩 microservices, ☁️ Kubernetes autoscaling, 🔗 Kafka and service meshes, 🗄️ database sharding and replication, 📊 monitoring, and :atom: frontend to ensure that our system grows efficiently. This approach means we can handle increased demand without impacting performance, costs, or user experience.
