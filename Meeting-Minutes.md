@@ -192,7 +192,7 @@ Agenda for Wednesday 23rd October team scrum:
 
 
 
-# October 23, 2024
+# Meeting Minutes 23/10/2024
 Attendance: Everyone but Joud, Ziad & Youssef
 Absent: None
 Note taker: Nicolas
