@@ -189,3 +189,49 @@ Agenda for Wednesday 23rd October team scrum:
 - Confirm individual team meeting times
 - Update status on diagram and document creation (discuss testing)
 - Discuss roles for the project (PO, Scrum  master)
+
+
+
+# October 23, 2024
+Attendance: Everyone but Joud, Ziad & Youssef
+Absent: None
+Note taker: Nicolas
+
+Agenda Items: 
+* Touched base: done
+  * Confirm individual team meeting times: 
+  * Front end: Wednesdays 7h
+* Backend TBD: first week is saturday 26th, 2024
+* Update status on diagram and document creation (discuss testing)
+* Discuss roles for the project (PO, Scrum master)
+
+Notes:
+* Architecture diagram review with Walid, Khalil and Wadeh regarding RabbitMQ or Kafka. TIME TBD
+* Website will be deployed on Walids personal server
+* Naming conventions: 
+  * Commit conventions: https://www.conventionalcommits.org/en/v1.0.0/
+  * Variable naming conventions and code style conventions (following google’s convention)
+* Positions:
+  * Scrum Master: Joud
+    * Be present in both SCRUM meetings of frontend and backend
+    * Sprint planning with PO & User story 
+  * Frontend lead: Nicolas 
+    * Sprint planning sessions attendance
+    * PR review
+  * Backend lead: Walid
+    * Sprint planning sessions attendance
+    * PR review
+  * Product Owner: Khalil
+    * Requirements definition & revision
+    * Translate requirements to User story 
+    * Sprint planning with Scrum master regarding which story is in or not
+    * Source of reference for requirements 
+
+Action items:
+* Backend find weekly meeting time
+* Architecture diagram review with Walid, Khalil and Wadeh regarding RabbitMQ or Kafka. TIME TBD
+* Team will continue to work on diagrams
+
+Other Notes & Information
+
+
