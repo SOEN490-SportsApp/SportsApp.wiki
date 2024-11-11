@@ -18,8 +18,7 @@ This wiki is your go-to guide for everything related to the Sporta project. Here
 ### ⚙️ Development and Infrastructure
 - **Infrastructure and Tools**: A list of the frameworks, databases, and tools that power Sporta.
 - **Deployment Plan**: Our step-by-step approach for releasing Sporta, from testing phases to the full public release.
-- **Performance**: Discover how we make Sporta scalable and responsive.
-- **System Performance Plan**: A guide to optimizing both backend and frontend performance.
+- **Performance**: Discover how we make Sporta scalable and responsive, a guide to optimizing both backend and frontend performance.
 
 ### 🛡️ Security and Compliance
 - **Security**: Learn about the layers of security we’ve built in to keep data safe and secure.
