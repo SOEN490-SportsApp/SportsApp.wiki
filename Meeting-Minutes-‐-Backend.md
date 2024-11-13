@@ -104,3 +104,23 @@ Todo:
 - 1.12 should it be broken down into more detailed stories?
 - 1.16 break down the tasks into more detailed tasks
 - 1.18 notification to the user of new badges and storage of past badges
+
+# Scrum -- 12/11/2024
+First Scrum after Iteration 1\
+Should tasks have story points? No, to not encourage Tasks usage as an equivalent to a user story.
+Wadeh vote on the tasks performed for the ci/cd implementation
+
+Did planning poker for sprint 5: #103, #155, #152, #153, #102
+
+Notes during Planning poker\
+1.18: keep track of who endorsed who to not allow duplicates/badge/user\
+2.2: High priority - High risk, create a service (copy paste). New model, new endpoint.\
+1.22: Frontend Member to create the email template (create an issue for it) - Keycloak will handle the email verification internally.\ 
+
+Notes on Testing:\
+Focus on Unit testing, 80% branch coverage\
+Define a structure for integration test:\
+- one test file for every endpoint
+- file name must have integration test in the name getUserIntegrationTest.java
+- Test containers for integration tests.
+
