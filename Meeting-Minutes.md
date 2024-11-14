@@ -310,5 +310,55 @@ Action items:
 * Everyone: fill out the peer review [forms](https://docs.google.com/forms/d/e/1FAIpQLSdcsUvUDhG0PSXgHOZXMtLrnIrbJadMunkHEsjLxhyE7l9IRw/viewform)
 
 
+# Meeting Minutes - 13/11/2024 Release 1 retrospective
+
+**Sprint Retrospective with the Team - Sprint 4**
+
+Date: 13/11/2024
+Presence: 
+Everyone was present, but Khalil due to family business
+
+**What Went Bad:**
+US may have been too big for the first sprint: big US that are early in the dependency should not have any user stories that are dependent on it IN THAT SAME SPRINT which means that big US should be planned one sprint in advance.\
+Unclear user stories details (major improvement in last sprint planning): verbal explanation on user stories was a little confusing especially with backend new libraries (this was fixed greatly for sprint 5)\
+Not focused too well on big picture design and implemented smaller components too quickly in frontend: bad infrastructure for global state management and authentication which made it hard to test UI components\
+No Figma: bottle necked the whole UI implementation\
+Test coverage criteria was not agreed on and enforced full stack\
+Frontend tasks can’t close their US if backend US aren't closed\
+Responsiveness Issues: focus on different mobile platforms\
+Too late to start implementation on frontend side\
+Lateness with release:\ 
+
+**What We Could do Better:\**
+Have common code hours dedicated for coding to have rhythm and momentum.\
+Have better resources and task definition for every task to help out people who might be new to the technology used.\
+More requirement involvement in the project (not only on features)\
+
+
+**Best case in the future: \**
+Create a discord channel for user reviews after deployment \
+Documentation of the backend domain diagram, SSD, user flow)\
+
+
+
+
+
+
+**Notes:\**
+ensure 80% coverage full stack to not break the pipeline\
+Improve tests backend\
+
+**TODOS\**
+Todo github issue/ wiki with all the requirements of the sprint1 on wiki with everyone assigned to their tasks with full transparency\
+Each stack agree on at least 2 hours of pair programming where we can join lounge voice chat and code\
+Next Frontend meeting discuss for enhancing technical details of user stories that have strong technical implementations\ 
+Create UI feedback from backend\
+Frontend change the plan from create event to view profile page information (design it now for full access view)\
+
+
+
+
+
+
 
 
