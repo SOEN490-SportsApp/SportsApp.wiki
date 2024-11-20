@@ -124,3 +124,38 @@ Define a structure for integration test:\
 - file name must have integration test in the name getUserIntegrationTest.java
 - Test containers for integration tests.
 
+# Scrum -- 19/11/2024
+Attendees: Dan, Patrick, Walid, Wadeh, Ziad, Joud
+
+Dan:
+  - Started creating the event-service microservice
+  - Writing more tests for login to reach 80% coverage
+Patrick:
+  - Sending the verification email is done
+  - Need to write tests for verification email
+  - Working on improving the coverage on editing profile
+Wadeh:
+  - Doing research related to kafka before implementation
+Walid:
+  - Set up the email verification 
+  - Changed the default message for the email
+  - Have to Update the registration endpoint to send the email verification 
+  - Will Work on a ticket to update the user model based on a frontend request
+Ziad:
+  - Created the badge model and retrieval and assigning to users
+  - Started working on unit tests and will start integration to reach 80%
+  - Still have to work on the integration tests from last sprint coverage
+
+Todo:
+  - Finalize the integration tests from last sprint
+  - Make tests for the tasks of this sprint
+  - Wadeh and Dan can focus on the more heavy implementation of the microservices rather than tests.
+  - The rest of the backend team should aim to >80 to balance the total unit and integration coverage
+  - Update the pipeline to enforce the 80% coverage without affecting development (wadeh and walid)
+
+Full stack: 
+  - Code freeze on Friday night
+
+
+
+
