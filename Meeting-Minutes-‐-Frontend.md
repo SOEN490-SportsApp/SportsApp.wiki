@@ -62,5 +62,43 @@ Member updates:
 
 
 
+# Meeting Minutes- 20/11/2024
+
+Updates: 
+Khalil:
+  - Finished the responsiveness task
+  - Class with 4 methods in centralization: vertical and horizontal scale, moderate vertical and horizontal scale. Pick during UI dev. 
+  - Demo for the work done on responsiveness for the team
+  - Updated the login and the registration pages with responsiveness 
+Joud:
+  - Finished up token storage persistence upon login
+  - Require edge cases to be handled for closing the app
+  - Should write tests for authcontext 
+  - Fix some recorded bugs 
+Monica:
+  - updated the figma for home page
+  - Finished the UI for edit profile
+Nico:
+  - Registering a profile after registration
+  - Most of the UI done with some minor cleanups
+  - Access to endpoint is awaiting backend update for the model
+  - Potentially work with json server
+Youssef:
+  - Settings page UI done
+  - Require a setting User Story to be made for the settings page
+  - Pages done: languages, 
+
+Action Items: 
+  - Discuss the storage for 
+  - Discuss Swagger for endpoint tests
+  - Create a User Story for the settings (Nico)
+  - Bug noticed (pressing on register now, the eyes on the password doest work on both perhaps the copy-paste of the password hiding) (Khalil to open a bug).
+  - Discuss with Walid
+
+Notes: 
+  - AsyncStorage: slow, unsecure, slowest.
+    - Alternative: SecureStore workaround the size limitation of the token.
+    - Make research for securestorage.
+
 
 
