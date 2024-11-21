@@ -358,7 +358,33 @@ Everyone was present, but Khalil due to family business
 
 
 
+# Meeting Minutes - 20/11/2024
+Attendance: all
+20/11/2024
 
+Frontend Updates:
+  - Somewhat on pace to change before Friday
+  - Change token storage from asyncstorage to securestorage with more research needed
+  - Home page, login, create account, register profile, settings page, edit profile
+  - Contemplating some technologies
+Backend Updates: 
+  - Event service almost running. Discussion for roles and permission are yet to be discussed
+  - Email verification is complete on registration
+  - Email template to be viewed and reviewed by frontend
+  - Email service (floating task) is in process of research
+  - Badges are almost done
+  - Update the model for the user soon
+  - Staging and production environment in the process (kubernetiks? idfk)
+  - Increasing code coverage (last and current sprint) to have a solid base of 80%.
+
+Discussion: 
+  - Code freeze for non release sprints: is it necessary? Give time to the end of sprint review and release and not be last minute. But perhaps a 48 h is not needed. Github release required for every iteration. Ensure that PRs show in release notes…which means don’t make high risk PRs last day.
+  - Currently the pipeline still accepts <80% coverage and has the possibility to bypass it for needed urgent features.
+  - Pipeline will only check commits ahead of main.
+  - Keep frontend at 80%
+
+TODO: 
+  - Create a sprint wiki (Joud).
 
 
 
