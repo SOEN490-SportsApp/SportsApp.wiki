@@ -156,6 +156,11 @@ Todo:
 Full stack: 
   - Code freeze on Friday night
 
-
+# Scrum -- 26/11/2024
+  - Full attendance (first meeting with Jean-Nicolas
+  - Did planning poker for sprint 6
+  - Todo:
+    - Dan can drop the authentication part of his event service implementation to be moved to 11.1
+    - Patrick and Jean-Nicolas (after finishing his first task (low risk low priority as per professor): Not move forward with 11.1 without updating the team on the reasons why a specific choice was picked to keep the team in check.
 
 
