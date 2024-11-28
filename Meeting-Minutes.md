@@ -387,6 +387,7 @@ TODO:
   - Create a sprint wiki (Joud).
 
 # Meeting Minutes - 27/11/2024
++ sprint retro for sprint 6
 Attendance: all with Jean-Nicolas
 
   - Frontend updates:
