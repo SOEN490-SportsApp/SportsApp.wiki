@@ -100,5 +100,50 @@ Notes:
     - Alternative: SecureStore workaround the size limitation of the token.
     - Make research for securestorage.
 
+# Meeting Minutes- 27/11/2024
+
+Team updates: 
+
+  - Nico: 
+    - Finish the PR 
+    - Suggested to fetch all the user information upon login to keep in a state management right away without landing on a page that requires the information.
+    - Workflows:
+      - Refused ones
+         - Register → login (token) → create profile
+         - Register (with registeredId) → create profile → login 
+         - Register -UserId → (internal login access token) create Profile (internal logout) →  external login
+      - Accepted one:
+         - Register account → (under the hood login) → register profile (updated?) → home
+    - Will push the code as is for now, and once Redux is implemented will update with an internal login after registering an account to get access tokens.
+
+  - Khalil: 
+    - Switched to SecureStore form Async storage
+    - Refactored AxiosInstance with optimized error handling (removed the bug that was returning constant 401 error response regardless what the error is)
+    - Future task to work on Redux 
+    - Discussed Redux mechanisms
+
+  - Monica:
+    - Edit profile (api integrated) 
+    - Review required 
+    - Fetched the existing information
+    - Used to patch to update
+    - Ready to push
+
+  - Joud:
+    - Persisted the tokens now (both access and refresh equally, logic is a bit flawed)
+    - Need to speak with Walid regarding reducing the refresh token (khalil to be included)
+
+  - Yousef: 
+    - Finished the task from the previous iteration and started the PR
+    - Needs to finalize the PR review
+    - Routing comment review: file-based routing discussion
+
+  - Todo: 
+     - rebase with monica, confirm the login/register
+     - Test review with khalil
+     - Khalil and Youssef discussion regarding the routing
+
+
+
 
 
