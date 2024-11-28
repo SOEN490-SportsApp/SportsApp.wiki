@@ -386,5 +386,28 @@ Discussion:
 TODO: 
   - Create a sprint wiki (Joud).
 
+# Meeting Minutes - 27/11/2024
+Attendance: all with Jean-Nicolas
 
+  - Frontend updates:
+    - Carry over resolving from last sprint (profile, refactoring with SecureStore for better security with token management, global state management with Redux)
+    - Slow first half of sprint 6
+    - Still to pick tasks for sprint 6
+    - UI done for settings page and editing profile page
+    - Creation of an event UI will be taking up after finals period
+  - Backend updates: 
+    - 2 new microservices added (email and event) to be fully integrated for use in this iteration
+    - User service is almost fully completed
+    - Revamp of user authentication and authorization to be centralized
+    - Most tasks for sprint 6 are event related (CRUD and join events) as a foundation for later sprints
+
+Notes: 
+  - Is the test coverage enforced yet? No.
+  - Sonarqube recommendation: implement without enforcing a push threshold just to have a visibility
+    - Split the threshold at 80% for Backend
+    - Keep it open for frontend
+
+TODO: 
+Enforcing the test coverage starting from sprint 7 (starting December 29)
+Next frontend talk about architecture
 
