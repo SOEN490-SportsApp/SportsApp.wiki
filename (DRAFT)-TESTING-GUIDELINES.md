@@ -34,7 +34,20 @@ keep it simple if you can!
 
 ## More details
 
-Sometimes, it may be tempting to over-verify some parts of the methods, 
+### general structure 
 
+Mock objects and regular objects should be instantiated first.
+
+(If you need to mock an object getting instantiated in the tested function, you can use mockConstruction.)
+
+followed by mocking behaviour (ie doAnswer.when or when.thenReturn etc...)
+
+For mocking behaviour, you should try to inject objects that you'll be able to track, (for example if you are verifying that an external method gets called by a specific object) 
+
+Sometimes, it may be tempting to over-verify some parts of the methods, 
 for example, testing sections that are not directly part of the method, but are part of the method calling our tested method (I know, its a lot of methodception)
+
+Remember, if your test feels like it's getting complicated, it may be an indication that your method needs to be simplified/delegated. 
+For example, instead of having everything in the service function, you can delegate some responsibility to your controller (eventMapping for instance)
+
 
