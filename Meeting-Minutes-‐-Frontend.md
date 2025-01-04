@@ -143,6 +143,47 @@ Team updates:
      - Test review with khalil
      - Khalil and Youssef discussion regarding the routing
 
+# Meeting Minutes- 4/1/2025
+
+Team Updates
+  - Youssef:
+    - Create event feature almost done. Need to modify small parts of the current UI. also, need to add a field for specifying required skill level.
+  - Nico:
+  - Khalil:
+    - This sprint finished the implementation of redux and some refactoring for better maintainability and organization.
+    - Met with Walid, and Nico to refine requirements and redo the dependency graph. Link to wiki: //TODO
+  - Joud:
+    - Updating the profile page to be full stack (remove the json server crap)
+    - Finishing up previous task for spamming the user with in app notifications to verify their email address
+    - Small collaborations with the team to fix and update some issues
+  - Monica:
+    - updated edit profile and will create a new PR
+
+  - Task assignments and task poker
+    - Joud
+      - Badges for players: 5 points
+      - Event cards in the profile page limit to 5 based on the date: 3 points
+      - Event cards in the FYP: 5 points
+      - (old) finalizing profile page
+      - (old) spamming user to verify email
+
+  - Khalil
+    - Cards page after clicking event: 8 points
+
+  - Youssef
+    - Update event fields: 5 points (done separately from event pages (khalil’s work), meaning it will include a simple access to events through a button - shared under the table functionality with Monica’s task to find events but different UI probably)
+
+  - Monica
+    - search bar in home page: 8 points (quality UI can be recycled for other search functionality)
+    - Delete your own profile: 2 points
+
+
+  - Nico: 
+    - Change your password: 8 points
+    - SDK migration: 51 -> 52
+
+ALL WILL DO FIGMA FIRST AND THEN PITCH IT TO THE TEAM
+
 
 
 
