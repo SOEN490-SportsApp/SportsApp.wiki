@@ -181,3 +181,94 @@ Additionally:
     - Be the user themselves (`#userId == authentication.name`), or
     - Have the role `ROLE_ADMIN`.
 - **Description**: Retrieves all friend requests received by a user.
+
+# Event Service Authentication and Authorization Documentation
+
+## Summary of Authentication and Authorization Policies
+
+1. **Endpoints Without Authentication**:
+   - `/event/{id}`
+
+2. **Endpoints With Specific Authorization**:
+   - `/event/{id}` (Update/Patch/Delete Event)
+
+
+---
+
+## Security Configuration Summary
+
+The `SecurityConfig` class defines the global security policies for the Event Service:
+- **Endpoints with Public Access**:
+  - `/event/{id}`
+
+- **All Other Endpoints**: Require authentication.
+
+Additionally:
+- CSRF protection is disabled.
+- JWT-based authentication is used, with a custom Keycloak JWT Authentication Converter.
+
+---
+
+## EventController Endpoints
+
+### 1. Retrieve Event  by ID
+- **Request Type**: `GET`
+- **Endpoint**: `/event/{id}`
+- **Authentication Required**: No
+- **Authorization Required**: No
+- **Description**: Fetches event details by their unique identifier.
+
+---
+
+### 2. Create Event
+- **Request Type**: `POST`
+- **Endpoint**: `/event`
+- **Authentication Required**: Yes
+- **Authorization Required**: No
+- **Description**: Creates a new event resource in the database.
+
+---
+
+### 3. Update Event
+- **Request Type**: `PUT`
+- **Endpoint**: `/event/{id}`
+- **Authentication Required**: Yes
+- **Authorization Required**:
+  - The requesting user must:
+    - Be the event creator (`@eventService.isCreator(#id, authentication.name)`), or
+    - Have the role `ROLE_ADMIN`.
+- **Description**: Updates a specified event.
+
+---
+
+### 4. Patch Event
+- **Request Type**: `PATCH`
+- **Endpoint**: `/event/{id}`
+- **Authentication Required**: Yes
+- **Authorization Required**:
+  - The requesting user must:
+    - Be the event creator (`@eventService.isCreator(#id, authentication.name)`), or
+    - Have the role `ROLE_ADMIN`.
+- **Description**: Partially updates a specified event.
+
+---
+
+### 5. Delete Event
+- **Request Type**: `DELETE`
+- **Endpoint**: `/event/{id}`
+- **Authentication Required**: Yes
+- **Authorization Required**:
+    - Be the event creator (`@eventService.isCreator(#id, authentication.name)`), or
+    - Have the role `ROLE_ADMIN`.
+- **Description**: Deletes a specified event. 
+
+---
+
+### 6. Join Event
+- **Request Type**: `Post`
+- **Endpoint**: `/event/{id}/join`
+- **Authentication Required**: yes
+- **Authorization Required**: No
+- **Description**: Join a specified event. 
+
+
