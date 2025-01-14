@@ -1,7 +1,3 @@
-# Roles 
-1. `ADMIN`: Role used for admin users. With this role, you can acces any endpoints. 
-2. `USER`: Default role given to all users.  
-
 # User Service Authentication and Authorization Documentation
 
 ## Summary of Authentication and Authorization Policies
