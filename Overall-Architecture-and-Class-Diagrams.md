@@ -1,8 +1,3 @@
-"Show us the layers in your system and your domain classes. You can also include individual class diagrams in your stories on GitHub
-Put in your highlevel arch diagram (ie the major components)
-
-For all existing arch diagrams, please only describe changes in your arch"
-
 # Software Architecture Diagram:
 ![image](https://github.com/user-attachments/assets/fa49b9a7-8516-4e94-943a-d9c7973cd81e)
 
