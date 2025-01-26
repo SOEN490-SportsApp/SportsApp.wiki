@@ -1,6 +1,4 @@
-Preface
-THIS IS A DRAFT AND NOT A FINAL DOCUMENT
-
+# New Testing Guidelines
 Any guidelines shown here may be subject to change.
 
 Purpose 
@@ -48,12 +46,10 @@ Sometimes, it may be tempting to over-verify some parts of the methods,
 for example, testing sections that are not directly part of the method, but are part of the method calling our tested method (I know, its a lot of methodception)
 
 Remember, if your test feels like it's getting complicated, it may be an indication that your method needs to be simplified/delegated. 
-For example, instead of having everything in the service function, you can delegate some responsibility to your controller (eventMapping for instance)
+
 
 ### Exceptions
-
-Any external functionality should not be tested. 
+EventMappers should have their own tests, and they should be mocked when indirectly used in other unit tests.
 Ambiguity: 
-Mappers shouldn't be tested unless the mapping function is custom made.
 Controller methods should not be tested unless the method does more than just calling the service function.
 # Integration tests
