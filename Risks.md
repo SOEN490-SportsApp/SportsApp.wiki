@@ -52,9 +52,9 @@ Criteria:
 * Mitigation: Requires immediate and intensive efforts, possibly involving all available resources.
 
 ## Risk Management Table
-![image](https://github.com/user-attachments/assets/c4ee4c09-6f1b-4771-a074-ae1c5b61d4e7)
+![image](https://github.com/user-attachments/assets/cd92a8ea-720c-4bff-a913-1924d6154626)
 
 ## Risk Management Matrix
-![image](https://github.com/user-attachments/assets/67d5b0ff-f48c-4f16-a34e-83fd5dc375e1)
+![image](https://github.com/user-attachments/assets/82c2da62-78ab-46ee-a997-95dd184a632a)
 
 
