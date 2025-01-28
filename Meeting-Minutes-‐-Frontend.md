@@ -186,5 +186,31 @@ ALL WILL DO FIGMA FIRST AND THEN PITCH IT TO THE TEAM
 
 
 
+# Meeting Minutes: 27/01/2025
+  - Talking points
+    - Users that create an event should automatically to be in the event in the backend, and remove the option to join an event if the user is the creator of the event (Khalil)
+    - Google address lookup (yousfino) 
+    - Create event time selection more user friendly (yousfino)
+    - Finish up the list for user events (events created by a user should have the delete option)
+    - Pagination on the home page event feed (Joud)
+    - Revamp the homepage design to not include just the feed and have more appealing
+    - Delete the user profile (endpoint ready) (Monica)
+    - When you find a profile after searching it, clicking on the card takes you to their profile (khalil)
+    - Finish up the friends’ list on the profile page (Joud)
+    - Delete event option on the event page however it is accessed, ONLY the user is the owner of the event(Monica)
+    - Research into SSO sign in/register and update the team (Nico)
+    - QR code to share profile and events (Nico)
+
+
+  - General Sprint Planning: 
+    - Sprint 8: 
+      - MUST finish the event (join, leave, delete, search, browse on all different pages) related and user (search, find, add friend request, unfriend, view profile, give badges?) related interactions.
+    - Sprint 9: 
+      - Messaging
+    - Sprint 10: 
+      - Notifications
+    - Sprint 11: 
+      - Clean up and polishing and debugging
+
 
 
