@@ -414,7 +414,7 @@ Next frontend talk about architecture
 
 
 # Release 2 Retrospective: 27/01/2025
-Opening statements: 
+### Opening statements: 
   - Discussion about reducing the scope of the application to increase the quality of the product. What does everyone think? For any specific feedback write it here anytime: 
     - No tournaments
     - in-app messaging (high risk resolution that must be kept)
