@@ -157,10 +157,44 @@ Full stack:
   - Code freeze on Friday night
 
 # Scrum -- 26/11/2024
-  - Full attendance (first meeting with Jean-Nicolas
+  - Full attendance (first meeting with Jean-Nicolas)
   - Did planning poker for sprint 6
   - Todo:
     - Dan can drop the authentication part of his event service implementation to be moved to 11.1
     - Patrick and Jean-Nicolas (after finishing his first task (low risk low priority as per professor): Not move forward with 11.1 without updating the team on the reasons why a specific choice was picked to keep the team in check.
+
+Action Item: 
+  - Check caching for refreshing frontend 
+# Scrum -- 27/01/2025
+  - Full Attendance
+### Discussion points: 
+  - Walid: Brought up the idea of helping frontend with some tasks 
+  - Wadeh: Discussed the idea of perhaps reducing the scope of the app if the load is too much 
+  - Patrick: Assign tasks that require research ahead of time (2 sprints in advance)
+  - R&D work is being taken care of.
+  - Wadeh: wants to take care of Kafka for communication between micro services - after 3 pm today to work.
+  - Is matchmaking done? We can say that search and filter based 
+
+Scrum:
+  - Dan:
+    - In app messaging microservices 💬
+  - Patrick:
+    - Wants to work on the logs 🪵
+  - Wadeh
+    - Will do Kafka in the coming days 🔥
+  - Walid
+    - 3 sprints to finish the infrastructure work (best case scenario for the application) including in app messaging, and posts, and notification no tournaments.
+    - Including images for profiles and posts should be cheap
+    - Deployment should be done this week
+  - Ziad
+    - Set up the storage micro-service (photos, files, videos, shared documents over chat. etc)
+  - Jean-Nicolas:
+    - VPN is going to be a challenge. Should be finished this week. Deployment should be done this week 
+Questions: 
+  - Tasks backlogs: 
+    - Wadeh: CI/CD enforcement (ready to be merged)
+    - Should we start research on direct messaging in apps? To give time for future sprints 
+
+
 
 
