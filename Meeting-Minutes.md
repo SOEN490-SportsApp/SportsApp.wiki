@@ -412,3 +412,28 @@ TODO:
 Enforcing the test coverage starting from sprint 7 (starting December 29)
 Next frontend talk about architecture
 
+
+# Release 2 Retrospective: 27/01/2025
+Opening statements: 
+  - Discussion about reducing the scope of the application to increase the quality of the product. What does everyone think? For any specific feedback write it here anytime: 
+    - No tournaments
+    - in-app messaging (high risk resolution that must be kept)
+    - Posts of events with photos
+    - Notifications (push and in-app)
+  - Delegate SOME frontend tasks after finishing backend tasks in the future (within the 3rd sprint)
+
+
+### Retrospective points of discussion:
+  - Finish in advance and not stay last minute to ensure non code work is done properly
+  - Disconnect in communication: We must ensure everyone has initiative to spark work and not let the lead fall on the same active people (keep a constant eye on the PRs, the issues to not have anyone else pick up.
+  - Harder commitment to PR review religiously (FAST, within 24 hours or PR post, Make sure to checkout the PR branch to run the application and use that in your PR. “worked for me, this is how it looks like etc).
+  - More frequent meetings for the whole meeting
+  - Backend try to update frontend on model updates
+  - NO WAIT TIME ON PRs
+  - Meet twice a week per stack and keep once a week for the full team (12 PM Thursday meeting for backend as a second team 
+)
+  - Write about the US and have a clear view of the whole US for the end of the project to have a good indicator of what tolerance we have. 
+  - Have the board reflect the ACTUAL progress real time of your work and not as last second task
+  - Fully complete the US on github with frontend.
+  - Use the board in the dailies as a progress tool.
+
