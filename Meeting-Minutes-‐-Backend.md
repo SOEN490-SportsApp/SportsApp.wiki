@@ -198,3 +198,29 @@ Questions:
 
 
 
+## Scrum 2 of the week 30/1/2025:
+Date: 30/01/2025
+Board is not ready for task poker
+  - Dan:
+    - Implemented the fix for frontend
+    - Created the messaging micro-service, requires some testing 
+    - Will do the unfriend request
+    - will tackle the 
+  - Patrick:
+    - Issue with the registerUser method: you require the mongodb ID in keycloak. In the dev server this doesn’t work. Will work on using a keycloak library to fix it? YES PLEASE 
+    - Research for the logging infrastructure at the same time
+  - Wadeh
+    - Working on kafka service (even though communication is possible between the services) still need to work on the workflow optimization
+    - Might use the java mail sender instead of the send grid. 
+  - Walid
+    - Testing Ingress and deployed locally and it works
+    - Gateway service communication was possible within the same Kubernetes Cluster
+    - Met with Joud and Nico to go over the requirements to redefine the user stories for the 3 upcoming sprint
+    - Will do a RESET password next to the forgot password
+  - Ziad
+    - Working on the storage micro-service, requires assistance 
+  - Jean-Nicolas:
+    - Might require more time for the VPN, haven’t had enough time to tackle the VPN.
+    - Should we consider setting up a rancher on the server machine? 
+
+
