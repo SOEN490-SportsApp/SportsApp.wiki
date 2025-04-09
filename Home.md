@@ -2,7 +2,7 @@
 
 ## About Sporta
 
-Sporta is a community-driven app designed to connect sports enthusiasts. With Sporta, users can create profiles, join or host sports events, participate in tournaments, and interact with other players. Whether you're into soccer, basketball, tennis, or more, Sporta brings people together to enjoy sports and build connections.
+Sporta is a community-driven app designed to connect sports enthusiasts. With Sporta, users can create profiles, join or host sports events, and interact with other players. Whether you're into soccer, basketball, tennis, or more, Sporta brings people together to enjoy sports and build connections.
 
 This wiki is your go-to guide for everything related to the Sporta project. Here you’ll find information on architecture, development, testing, deployment, and more. Use the sidebar to explore each section and learn about the work behind Sporta. Let's dive in! 🌊
 
