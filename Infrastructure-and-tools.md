@@ -56,6 +56,6 @@
 
 | Name | Type | Description |
 | ----- | ----- | ----- |
-| Google Cloud| Cloud Platform| <ul><li>**Purpose**: </li>Provides cloud services and hosting. <br><li>**Use**: Networking, Kubernetes (in more details below), standalone server  </li></ul> |
-| GKE | Kubernetes Engine | <ul><li>**Purpose**:Make maintaining and managing kubernetes more streamlined </li>Make maintaining and managing kubernetes more streamlined<br><li>**Use**: The backend service is hosted in GKE. </li></ul> |
-| Wireguard VPN| VPN Tunnel | <ul><li>**Purpose**:</li>VPN tunnel to access on-prem services<br><li>**Use**: Connects GKE pods to mongodb database hosted on a separate server</li></ul> |
+| Google Cloud| Cloud Platform| <ul><li>**Purpose**: Provides cloud services and hosting.</li> <br><li>**Use**: Networking, Kubernetes (in more details below), standalone server  </li></ul> |
+| GKE | Kubernetes Engine | <ul><li>**Purpose**:Make maintaining and managing kubernetes more streamlined</li><br><li>**Use**: The backend service is hosted in GKE. </li></ul> |
+| Wireguard VPN| VPN Tunnel | <ul><li>**Purpose**:VPN tunnel to access on-prem services</li><br><li>**Use**: Connects GKE pods to mongodb database hosted on a separate server</li></ul> |
