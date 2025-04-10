@@ -52,4 +52,10 @@
 | SonarQube | Tool | <ul><li>**Purpose**: Continuous inspection tool for code quality and security. </li><br><li>**Use**: Runs static code analysis on both backend (Spring) and frontend (React Native) codebases to enforce coding standards, detect bugs, and ensure security compliance.</li></ul> |
 | ESLint | Tool | <ul><li>**Purpose**: Linter for JavaScript and TypeScript. </li><br><li>**Use**: Ensures consistent code quality and enforces coding standards across the React Native application, reducing bugs and improving maintainability.</li></ul> |
 
+# Infrastructure
 
+| Name | Type | Description |
+| ----- | ----- | ----- |
+| Google Cloud| Cloud Platform| <ul><li>**Purpose**: </li>Provides cloud services and hosting. <br><li>**Use**: Networking, Kubernetes (in more details below), standalone server  </li></ul> |
+| GKE | Kubernetes Engine | <ul><li>**Purpose**:Make maintaining and managing kubernetes more streamlined </li><br><li>**Use**: The backend service is hosted in GKE. </li></ul> |
+| Wireguard VPN| VPN Tunnel | <ul><li>**Purpose**:</li>VPN tunnel to access on-prem services<br><li>**Use**: Connects GKE pods to mongodb database hosted on a separate server</li></ul> |
