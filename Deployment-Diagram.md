@@ -2,8 +2,6 @@
 
 ![Deployment Diagram](https://github.com/user-attachments/assets/97f31ee7-f884-41a1-9e67-df644a3d9a48)
 
-Sure! Here's the updated wiki document surrounded with triple backticks for markdown formatting:
-
 ## Overview
 
 This deployment diagram provides a high-level view of our microservice architecture, illustrating how different components interact with each other within the system. Our architecture is designed to support scalability, maintainability, and fault tolerance—essential qualities for modern, distributed applications.
