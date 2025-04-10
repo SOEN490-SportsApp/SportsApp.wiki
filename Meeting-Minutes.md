@@ -1,3 +1,7 @@
+All meeting minutes:
+
+https://drive.google.com/file/d/1K3mqJJosk1BcF5pTFWgPLvgE1f-k49TW/view?usp=sharing
+
 # Meeting Minutes - 26/09/24
 ## Meeting Information
 **Meeting Date/Time:** Thursday, September 26th, 2024 | 9:30 PM   
